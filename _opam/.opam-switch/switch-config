@@ -1,0 +1,11 @@
+opam-version: "2.0"
+synopsis: "/home/pery/Documents/Projet-MI"
+opam-root: "/home/pery/.opam"
+invariant: ["ocaml-base-compiler" {= "4.14.1"} | "ocaml-system" {= "4.14.1"}]
+paths {
+  
+}
+variables {
+  user: "pery"
+  group: "pery"
+}
